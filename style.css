@@ -1,0 +1,105 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #b8c4f4;
+  padding: 40px;
+  color: #022f89;
+}
+* {
+  box-sizing: border-box;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#titlu {
+  font-size: 2.5rem;
+  color: #152e89;
+  text-shadow: 1px 1px #ccd9e6;
+}
+
+.subtitlu {
+  font-size: 1.5rem;
+  color: #152e89;
+  text-shadow: 1px 1px #ccd9e6;
+  text-align: center;
+}
+#th2 {
+  background-color: #0776d0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  margin-left: 0px;
+  margin-right: 0px;
+  border: 3px solid #113865;
+  border-radius: 10px;
+  box-shadow: 4px 3px 3px 3px #172e89;
+}
+
+table th {
+  background-color: #003865;
+  color: #fff;
+  padding: 7px;
+  font-weight: 500;
+}
+
+table td {
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 2px 2px #172e89;
+}
+
+.nume-adresa,
+.nume-adresa th {
+  background-color: #162e89;
+}
+
+.booking {
+  width: 50%;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #b8c4f4;
+  border: 1px solid #113865;
+  border-radius: 10px;
+  box-shadow: 2px 2px 2px 2px #172e89;
+}
+
+.booking label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.booking input,
+.booking textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #113865;
+  border-radius: 4px;
+}
+
+.Buton {
+  width: 100%;
+  padding: 10px;
+  background-color: #022f89;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.Buton:hover {
+  background-color: #f20606;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  font-style: italic;
+}
